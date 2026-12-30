@@ -28,9 +28,7 @@ msgstr "0 分鐘 = 立即"
 
 #: dragonpilot/settings/min-feat.lon.acm.py:9
 #, python-format
-msgid ""
-"Adaptive Coasting Mode (ACM) reduces braking to allow smoother coasting when "
-"appropriate."
+msgid "Adaptive Coasting Mode (ACM) reduces braking to allow smoother coasting when appropriate."
 msgstr "自適應滑行模式 (ACM) 在適當情況下減少煞車，實現更平順的滑行。"
 
 #: dragonpilot/settings/min-feat.lon.aem.py:8
@@ -45,14 +43,13 @@ msgstr "自適駕駛風格 (APM)"
 
 #: dragonpilot/settings/min-feat.lon.aem.py:9
 #, python-format
-msgid ""
-"Adaptive mode switcher between ACC and Blended based on driving context."
+msgid "Adaptive mode switcher between ACC and Blended based on driving context."
 msgstr "根據駕駛情境自動在 ACC 和混合模式間切換。"
 
 #: dragonpilot/settings/openpilot.toggles.py:89
 #, python-format
 msgid "Aggressive"
-msgstr ""
+msgstr "積極"
 
 #: dragonpilot/settings/min-feat.ui.lead-stats.py:10
 #, python-format
@@ -61,14 +58,13 @@ msgstr "全部"
 
 #: dragonpilot/settings/min-feat.dev.o3-v2.py:9
 #, python-format
-msgid ""
-"Allow openpilot to obey right-hand traffic conventions on right driver seat."
+msgid "Allow openpilot to obey right-hand traffic conventions on right driver seat."
 msgstr "允許 openpilot 在右駕車輛上遵循右側通行規則。"
 
 #: dragonpilot/settings/openpilot.toggles.py:50
 #, python-format
 msgid "Always-On Driver Monitoring"
-msgstr ""
+msgstr "持續監控駕駛"
 
 #: dragonpilot/settings/min-feat.lat.alka-v2.py:8
 #, python-format
@@ -92,12 +88,8 @@ msgstr "自動關機延遲"
 
 #: dragonpilot/settings/min-feat.lon.apm.py:9
 #, python-format
-msgid ""
-"Automatically switches personality to \"Aggressive\" below 30 km/h and "
-"restores your selected personality above 40 km/h."
-msgstr ""
-"當車速低於 30 km/h 時，自動切換至「積極」模式；當車速高於 40 km/h 時，恢復成"
-"您原先選擇的模式。"
+msgid "Automatically switches personality to \"Aggressive\" below 30 km/h and restores your selected personality above 40 km/h."
+msgstr "當車速低於 30 km/h 時，自動切換至「積極」模式；當車速高於 40 km/h 時，恢復成您原先選擇的模式。"
 
 #: dragonpilot/settings/brand-vag-avoid-eps-lockout.py:8
 #, python-format
@@ -106,24 +98,18 @@ msgstr "避免 EPS 鎖定"
 
 #: dragonpilot/settings/min-feat.lat.road-edge-detection.py:9
 #, python-format
-msgid ""
-"Block lane change assist when the system detects the road edge.<br>NOTE: "
-"This will show 'Car Detected in Blindspot' warning."
-msgstr ""
-"當系統偵測到道路邊緣時阻止變換車道輔助。<br>注意：這將顯示「偵測到盲點車輛」"
-"警告。"
+msgid "Block lane change assist when the system detects the road edge.<br>NOTE: This will show 'Car Detected in Blindspot' warning."
+msgstr "當系統偵測到道路邊緣時阻止變換車道輔助。<br>注意：這將顯示「偵測到盲點車輛」警告。"
 
 #: dragonpilot/settings/min-feat.dev.opview.py:9
 #, python-format
-msgid ""
-"Broadcasts telemetry to the opview App (available on Android). Requires the "
-"companion App to be running on an external display."
+msgid "Broadcasts telemetry to the opview App (available on Android). Requires the companion App to be running on an external display."
 msgstr "將遙測數據廣播至 opview 應用程式 (Android 適用)。"
 
 #: dragonpilot/settings/openpilot.developer.py:76
 #, python-format
 msgid "Clear SSH Keys"
-msgstr ""
+msgstr "清除 SSH 金鑰"
 
 #: dragonpilot/settings/min-feat.dev.delay-loggerd.py:8
 #, python-format
@@ -132,13 +118,8 @@ msgstr "延遲啟動記錄程式："
 
 #: dragonpilot/settings/min-feat.dev.delay-loggerd.py:9
 #, python-format
-msgid ""
-"Delays the startup of loggerd and its related processes when the device goes "
-"on-road.<br>This prevents the initial moments of a drive from being "
-"recorded, protecting location privacy at the start of a trip."
-msgstr ""
-"當設備上路時延遲啟動記錄程式及相關程序。<br>這可防止行程開始時的位置被記錄，"
-"保護隱私。"
+msgid "Delays the startup of loggerd and its related processes when the device goes on-road.<br>This prevents the initial moments of a drive from being recorded, protecting location privacy at the start of a trip."
+msgstr "當設備上路時延遲啟動記錄程式及相關程序。<br>這可防止行程開始時的位置被記錄，保護隱私。"
 
 #: dragonpilot/settings/min-feat.dev.disable-connect.py:8
 #, python-format
@@ -147,25 +128,23 @@ msgstr "停用 Comma Connect"
 
 #: dragonpilot/settings/min-feat.dev.disable-connect.py:9
 #, python-format
-msgid ""
-"Disable Comma connect service if you do not wish to upload / being tracked "
-"by the service."
+msgid "Disable Comma connect service if you do not wish to upload / being tracked by the service."
 msgstr "如果您不希望上傳資料或被服務追蹤，請停用 Comma Connect 服務。"
 
 #: dragonpilot/settings/openpilot.toggles.py:74
 #, python-format
 msgid "Disable Logging"
-msgstr ""
+msgstr "停用記錄"
 
 #: dragonpilot/settings/openpilot.toggles.py:80
 #, python-format
 msgid "Disable Updates"
-msgstr ""
+msgstr "停用更新"
 
 #: dragonpilot/settings/openpilot.toggles.py:38
 #, python-format
 msgid "Disengage on Accelerator Pedal"
-msgstr ""
+msgstr "踩下加速踏板時脫離"
 
 #: dragonpilot/settings/min-feat.ui.lead-stats.py:8
 #, python-format
@@ -179,13 +158,8 @@ msgstr "顯示模式"
 
 #: dragonpilot/settings/min-feat.ui.lead-stats.py:9
 #, python-format
-msgid ""
-"Display the statistics of lead car and/or radar tracking points.<br>Lead: "
-"Lead stats only<br>Radar: Radar tracking point stats only<br>All: Lead and "
-"Radar stats<br>NOTE: Radar option only works on certain vehicle models."
-msgstr ""
-"顯示前車和/或雷達追蹤點的統計資料。<br>前車：僅顯示前車統計<br>雷達：僅顯示雷"
-"達追蹤點統計<br>全部：顯示前車和雷達統計<br>注意：雷達選項僅適用於特定車型。"
+msgid "Display the statistics of lead car and/or radar tracking points.<br>Lead: Lead stats only<br>Radar: Radar tracking point stats only<br>All: Lead and Radar stats<br>NOTE: Radar option only works on certain vehicle models."
+msgstr "顯示前車和/或雷達追蹤點的統計資料。<br>前車：僅顯示前車統計<br>雷達：僅顯示雷達追蹤點統計<br>全部：顯示前車和雷達統計<br>注意：雷達選項僅適用於特定車型。"
 
 #: dragonpilot/settings/brand.toyota.door-auto-lock-unlock.py:8
 #, python-format
@@ -195,12 +169,12 @@ msgstr "車門自動鎖定/解鎖"
 #: dragonpilot/settings/openpilot.toggles.py:87
 #, python-format
 msgid "Driving Personality"
-msgstr ""
+msgstr "駕駛風格"
 
 #: dragonpilot/settings/openpilot.developer.py:29
 #, python-format
 msgid "Enable ADB"
-msgstr ""
+msgstr "啟用 ADB"
 
 #: dragonpilot/settings/min-feat.lon.acm.py:8
 #, python-format
@@ -215,7 +189,7 @@ msgstr "啟用蜂鳴器（警告）"
 #: dragonpilot/settings/openpilot.toggles.py:44
 #, python-format
 msgid "Enable Lane Departure Warnings"
-msgstr ""
+msgstr "啟用偏離車道警示"
 
 #: dragonpilot/settings/min-feat.dev.o3-v2.py:8
 #, python-format
@@ -225,42 +199,36 @@ msgstr "啟用右駕模式"
 #: dragonpilot/settings/openpilot.developer.py:35
 #, python-format
 msgid "Enable SSH"
-msgstr ""
+msgstr "啟用 SSH"
 
 #: dragonpilot/settings/brand-vag-a0-sng.py:8
 #, python-format
 msgid "Enable Stop-and-Go on A0 Platform"
-msgstr ""
+msgstr "啟用 A0 平台走停功能"
 
 #: dragonpilot/settings/brand-toyota-tss1-sng.py:8
 #, python-format
 msgid "Enable Stop-and-Go on TSS1"
-msgstr ""
+msgstr "啟用 TSS1 走停功能"
 
 #: dragonpilot/settings/min-feat.dev.dashy-v2.py:8
 #, python-format
 msgid "Enable dashy Visual"
-msgstr ""
+msgstr "啟用整合控制台視覺顯示"
 
 #: dragonpilot/settings/min-feat.lat.alka-v2.py:9
 #, python-format
-msgid ""
-"Enable lateral control even when ACC/cruise is disengaged, using ACC Main or "
-"LKAS button to toggle. Vehicle must be moving."
-msgstr ""
-"即使 ACC/巡航未啟用也保持橫向控制，使用 ACC Main 或 LKAS 按鈕切換。車輛必須在"
-"行駛中。"
+msgid "Enable lateral control even when ACC/cruise is disengaged, using ACC Main or LKAS button to toggle. Vehicle must be moving."
+msgstr "即使 ACC/巡航未啟用也保持橫向控制，使用 ACC Main 或 LKAS 按鈕切換。車輛必須在行駛中。"
 
 #: dragonpilot/settings/openpilot.toggles.py:27
 #, python-format
 msgid "Enable openpilot"
-msgstr ""
+msgstr "啟用 openpilot"
 
 #: dragonpilot/settings/brand.toyota.door-auto-lock-unlock.py:9
 #, python-format
-msgid ""
-"Enable openpilot to auto-lock doors above 20 km/h and auto-unlock when "
-"shifting to Park."
+msgid "Enable openpilot to auto-lock doors above 20 km/h and auto-unlock when shifting to Park."
 msgstr "啟用 openpilot 在時速超過 20 公里時自動鎖門，換至 P 檔時自動解鎖。"
 
 #: dragonpilot/settings/min-feat.dev.opview.py:8
@@ -271,22 +239,17 @@ msgstr "啟用 opview"
 #: dragonpilot/settings/openpilot.toggles.py:33
 #, python-format
 msgid "Experimental Mode"
-msgstr ""
+msgstr "實驗模式"
 
 #: dragonpilot/settings/min-feat.lat.lat-offset.py:9
 #, python-format
-msgid ""
-"Fine-tune where the car drives within the lane. Positive values move the car "
-"left, negative values move right.<br>Recommended to start with small values "
-"(±5cm) and adjust based on preference."
-msgstr ""
-"微調車輛在車道內的位置。正值使車輛向左偏移，負值使車輛向右偏移。<br>建議從較"
-"小的數值（±5 公分）開始，並依個人喜好進行調整。"
+msgid "Fine-tune where the car drives within the lane. Positive values move the car left, negative values move right.<br>Recommended to start with small values (±5cm) and adjust based on preference."
+msgstr "微調車輛在車道內的位置。正值使車輛向左偏移，負值使車輛向右偏移。<br>建議從較小的數值（±5 公分）開始，並依個人喜好進行調整。"
 
 #: dragonpilot/settings/openpilot.developer.py:64
 #, python-format
 msgid "GitHub Username (SSH Keys)"
-msgstr ""
+msgstr "GitHub 使用者名稱（SSH 金鑰）"
 
 #: dragonpilot/settings/min-feat.ui.hide-hud.py:8
 #, python-format
@@ -296,7 +259,7 @@ msgstr "行駛超過此速度時隱藏 HUD："
 #: dragonpilot/settings/openpilot.developer.py:40
 #, python-format
 msgid "Joystick Debug Mode"
-msgstr ""
+msgstr "搖桿除錯模式"
 
 #: dragonpilot/settings/min-feat.lat.lca.py:8
 #, python-format
@@ -306,7 +269,7 @@ msgstr "變換車道輔助啟用速度："
 #: dragonpilot/settings/openpilot.developer.py:85
 #, python-format
 msgid "Last Errors"
-msgstr ""
+msgstr "最近的錯誤"
 
 #: dragonpilot/settings/min-feat.ui.lead-stats.py:10
 #, python-format
@@ -315,22 +278,18 @@ msgstr "前車"
 
 #: dragonpilot/settings/brand-honda-nidec-stock-long.py:9
 #, python-format
-msgid ""
-"Let the Honda Nidec ACC handle gas and brake instead of openpilot. Lateral "
-"control (steering) still runs through openpilot."
-msgstr ""
+msgid "Let the Honda Nidec ACC handle gas and brake instead of openpilot. Lateral control (steering) still runs through openpilot."
+msgstr "由 Honda Nidec 自適應巡航控制油門和煞車。橫向控制（轉向）仍由 openpilot 負責。"
 
 #: dragonpilot/settings/brand-toyota-stock-lon.py:9
 #, python-format
-msgid ""
-"Let the car's built-in ACC handle gas and brake instead of openpilot. "
-"Lateral control (steering) still runs through openpilot."
-msgstr ""
+msgid "Let the car's built-in ACC handle gas and brake instead of openpilot. Lateral control (steering) still runs through openpilot."
+msgstr "由原廠自適應巡航控制油門和煞車。橫向控制（轉向）仍由 openpilot 負責。"
 
 #: dragonpilot/settings/openpilot.developer.py:45
 #, python-format
 msgid "Longitudinal Maneuver Mode"
-msgstr ""
+msgstr "縱向操控測試模式"
 
 #: dragonpilot/settings/min-feat.ui.display-mode.py:10
 #, python-format
@@ -352,13 +311,7 @@ msgstr "OP+"
 msgid "OP-"
 msgstr "OP-"
 
-#: dragonpilot/settings/min-feat.dev.delay-loggerd.py:15
-#: dragonpilot/settings/min-feat.dev.auto-shutdown.py:15
-#: dragonpilot/settings/min-feat.dev.alert-mode.py:10
-#: dragonpilot/settings/min-feat.ui.hide-hud.py:15
-#: dragonpilot/settings/min-feat.ui.lead-stats.py:10
-#: dragonpilot/settings/min-feat.lat.lca.py:15
-#: dragonpilot/settings/min-feat.lat.lca.py:30
+#: dragonpilot/settings/min-feat.dev.delay-loggerd.py:15 dragonpilot/settings/min-feat.dev.auto-shutdown.py:15 dragonpilot/settings/min-feat.dev.alert-mode.py:10 dragonpilot/settings/min-feat.ui.hide-hud.py:15 dragonpilot/settings/min-feat.ui.lead-stats.py:10 dragonpilot/settings/min-feat.lat.lca.py:15 dragonpilot/settings/min-feat.lat.lca.py:30
 #, python-format
 msgid "Off"
 msgstr "關閉"
@@ -396,17 +349,17 @@ msgstr "彩虹行駛路徑（類似特斯拉）"
 #: dragonpilot/settings/openpilot.toggles.py:56
 #, python-format
 msgid "Record and Upload Driver Camera"
-msgstr ""
+msgstr "錄製並上傳車內鏡頭"
 
 #: dragonpilot/settings/openpilot.toggles.py:62
 #, python-format
 msgid "Record and Upload Microphone Audio"
-msgstr ""
+msgstr "錄製並上傳麥克風音訊"
 
 #: dragonpilot/settings/openpilot.toggles.py:89
 #, python-format
 msgid "Relaxed"
-msgstr ""
+msgstr "舒適"
 
 #: dragonpilot/selfdrive/ui/layouts/settings/dragonpilot.py:239
 #, python-format
@@ -425,18 +378,13 @@ msgstr "將 dragonpilot 設定重置為預設值並重新啟動設備。"
 
 #: dragonpilot/settings/brand-toyota-tss1-sng.py:9
 #, python-format
-msgid ""
-"Restores stop-and-go behavior on Toyota Safety Sense 1.0 vehicles, allowing "
-"openpilot to resume from a full stop without driver intervention."
-msgstr ""
+msgid "Restores stop-and-go behavior on Toyota Safety Sense 1.0 vehicles, allowing openpilot to resume from a full stop without driver intervention."
+msgstr "恢復 Toyota Safety Sense 1.0 車輛的走停功能，讓 openpilot 在完全停車後無須駕駛介入即可重新起步。"
 
 #: dragonpilot/settings/brand-vag-a0-sng.py:9
 #, python-format
-msgid ""
-"Restores stop-and-go behavior on VAG A0 platform vehicles (Polo, Fabia, "
-"Ibiza, etc.), allowing openpilot to resume from a full stop without driver "
-"intervention."
-msgstr ""
+msgid "Restores stop-and-go behavior on VAG A0 platform vehicles (Polo, Fabia, Ibiza, etc.), allowing openpilot to resume from a full stop without driver intervention."
+msgstr "恢復福斯集團 A0 平台車輛（Polo、Fabia、Ibiza 等）的走停功能，讓 openpilot 在完全停車後無須駕駛介入即可重新起步。"
 
 #: dragonpilot/settings/min-feat.lat.road-edge-detection.py:8
 #, python-format
@@ -446,62 +394,47 @@ msgstr "道路邊緣偵測 (RED)"
 #: dragonpilot/settings/brand-vag-avoid-eps-lockout.py:9
 #, python-format
 msgid "Scale steering torque down at low speeds to avoid EPS lockout."
-msgstr ""
+msgstr "低速時降低轉向扭力，避免電子動力方向機鎖定。"
 
 #: dragonpilot/settings/min-feat.lon.ext-radar.py:9
 #, python-format
-msgid ""
-"See https://github.com/eFiniLan/openpilot-ext-radar-addon for more "
-"information."
+msgid "See https://github.com/eFiniLan/openpilot-ext-radar-addon for more information."
 msgstr "詳情請參閱 https://github.com/eFiniLan/openpilot-ext-radar-addon。"
 
 #: dragonpilot/settings/openpilot.toggles.py:89
 #, python-format
 msgid "Standard"
-msgstr ""
+msgstr "標準"
 
-#: dragonpilot/settings/min-feat.ui.display-mode.py:10
-#: dragonpilot/settings/min-feat.dev.alert-mode.py:10
+#: dragonpilot/settings/min-feat.ui.display-mode.py:10 dragonpilot/settings/min-feat.dev.alert-mode.py:10
 #, python-format
 msgid "Std."
 msgstr "標準"
 
 #: dragonpilot/settings/min-feat.ui.display-mode.py:9
 #, python-format
-msgid ""
-"Std.: Stock behavior.<br>MAIN+: ACC MAIN on = Display ON.<br>OP+: OP enabled "
-"= Display ON.<br>MAIN-: ACC MAIN on = Display OFF<br>OP-: OP enabled = "
-"Display OFF."
-msgstr ""
-"標準：原廠行為。<br>MAIN+：ACC MAIN 開啟 = 螢幕開啟。<br>OP+：OP 啟用 = 螢幕"
-"開啟。<br>MAIN-：ACC MAIN 開啟 = 螢幕關閉。<br>OP-：OP 啟用 = 螢幕關閉。"
+msgid "Std.: Stock behavior.<br>MAIN+: ACC MAIN on = Display ON.<br>OP+: OP enabled = Display ON.<br>MAIN-: ACC MAIN on = Display OFF<br>OP-: OP enabled = Display OFF."
+msgstr "標準：原廠行為。<br>MAIN+：ACC MAIN 開啟 = 螢幕開啟。<br>OP+：OP 啟用 = 螢幕開啟。<br>MAIN-：ACC MAIN 開啟 = 螢幕關閉。<br>OP-：OP 啟用 = 螢幕關閉。"
 
 #: dragonpilot/settings/min-feat.dev.alert-mode.py:9
 #, python-format
-msgid ""
-"Std.: Stock behaviour.<br>Warning: Only emits sound when there is a warning."
-"<br>Off: Does not emit any sound at all."
-msgstr ""
-"標準：原廠行為。<br>警告：僅在有警告時發出聲音。<br>關閉：完全不發出聲音。"
+msgid "Std.: Stock behaviour.<br>Warning: Only emits sound when there is a warning.<br>Off: Does not emit any sound at all."
+msgstr "標準：原廠行為。<br>警告：僅在有警告時發出聲音。<br>關閉：完全不發出聲音。"
 
 #: dragonpilot/settings/openpilot.developer.py:71
 #, python-format
 msgid "Stored SSH Keys"
-msgstr ""
+msgstr "已儲存的 SSH 金鑰"
 
 #: dragonpilot/settings/min-feat.ui.hide-hud.py:9
 #, python-format
-msgid ""
-"To prevent screen burn-in, hide Speed, MAX Speed, and Steering/DM Icons when "
-"the car moves.<br>Off = Stock Behavior<br>1 km/h = 0.6 mph"
-msgstr ""
-"為防止螢幕烙印，在車輛行駛時隱藏速度、最高速度和轉向/DM 圖示。<br>關閉 = 原廠"
-"行為<br>1 公里/時 = 0.6 英里/時"
+msgid "To prevent screen burn-in, hide Speed, MAX Speed, and Steering/DM Icons when the car moves.<br>Off = Stock Behavior<br>1 km/h = 0.6 mph"
+msgstr "為防止螢幕烙印，在車輛行駛時隱藏速度、最高速度和轉向/DM 圖示。<br>關閉 = 原廠行為<br>1 公里/時 = 0.6 英里/時"
 
 #: dragonpilot/settings/openpilot.developer.py:56
 #, python-format
 msgid "UI Debug Mode"
-msgstr ""
+msgstr "介面除錯模式"
 
 #: dragonpilot/settings/min-feat.dev.o3-v2.py:20
 #, python-format
@@ -516,12 +449,12 @@ msgstr "使用外部雷達"
 #: dragonpilot/settings/openpilot.toggles.py:68
 #, python-format
 msgid "Use Metric System"
-msgstr ""
+msgstr "使用公制"
 
 #: dragonpilot/settings/brand-honda-nidec-stock-long.py:8
 #, python-format
 msgid "Use Stock Longitudinal (Nidec)"
-msgstr ""
+msgstr "使用原廠縱向控制（Nidec）"
 
 #: dragonpilot/settings/brand-toyota-stock-lon.py:8
 #, python-format
@@ -545,10 +478,8 @@ msgstr "公分"
 
 #: dragonpilot/settings/min-feat.dev.dashy-v2.py:9
 #, python-format
-msgid ""
-"dashy - dragonpilot's all-in-one system hub.<br><br>Visit http://&lt;"
-"device_ip&gt;:5088 to access.<br><br>Enable this to use Tesla Visual/HUD."
-msgstr ""
+msgid "dashy - dragonpilot's all-in-one system hub.<br><br>Visit http://&lt;device_ip&gt;:5088 to access.<br><br>Enable this to use Tesla Visual/HUD."
+msgstr "整合控制台是DragonPilot的多功能系統中心。<br><br>請前往 http://&lt;device_ip&gt;:5088 存取。<br><br>啟用後即可使用特斯拉視覺顯示與抬頭顯示。"
 
 #: dragonpilot/settings/min-feat.ui.hide-hud.py:14
 #, python-format
@@ -563,12 +494,12 @@ msgstr "分鐘"
 #: dragonpilot/settings/min-feat.lat.lca.py:14
 #, python-format
 msgid "mph"
-msgstr "mph"
+msgstr "英里／小時"
 
 #: dragonpilot/settings/openpilot.developer.py:50
 #, python-format
 msgid "openpilot Longitudinal Control (Alpha)"
-msgstr ""
+msgstr "openpilot 縱向控制（Alpha）"
 
 #: dragonpilot/selfdrive/ui/mici/layouts/dashy_qrcode.py:18
 #, python-format
@@ -580,107 +511,7 @@ msgstr "或使用瀏覽器開啟"
 msgid "scan to access"
 msgstr "掃描以存取"
 
-#: dragonpilot/settings/min-feat.dev.delay-loggerd.py:14
-#: dragonpilot/settings/min-feat.lat.lca.py:29
+#: dragonpilot/settings/min-feat.dev.delay-loggerd.py:14 dragonpilot/settings/min-feat.lat.lca.py:29
 #, python-format
 msgid "sec"
 msgstr "秒"
-
-#, python-format
-#~ msgid " km/h"
-#~ msgstr " 公里/時"
-
-#, python-format
-#~ msgid " mins"
-#~ msgstr " 分鐘"
-
-#, python-format
-#~ msgid " mph"
-#~ msgstr " 英里/時"
-
-#, python-format
-#~ msgid " sec"
-#~ msgstr " 秒"
-
-#, python-format
-#~ msgid " secs"
-#~ msgstr " 秒"
-
-#, python-format
-#~ msgid "0 mins = Immediately"
-#~ msgstr "0 分鐘 = 立即"
-
-#, python-format
-#~ msgid ""
-#~ "DTSC automatically adjusts the vehicle's predicted speed based on "
-#~ "upcoming road curvature and grip conditions.<br>Originally from the "
-#~ "openpilot TACO branch."
-#~ msgstr ""
-#~ "DTSC 根據前方道路曲率和抓地力條件自動調整車輛預測速度。<br>源自 openpilot "
-#~ "TACO 分支。"
-
-#, python-format
-#~ msgid "Dynamic Accel Slew Rate (DASR)"
-#~ msgstr "動態加速變化率 (DASR)"
-
-#, python-format
-#~ msgid "Dynamic Turn Speed Control (DTSC)"
-#~ msgstr "動態轉彎速度控制 (DTSC)"
-
-#, python-format
-#~ msgid "Enable TSS1 SnG Mod"
-#~ msgstr "啟用 TSS1 走停修正"
-
-#, python-format
-#~ msgid "MQB A0 SnG Mod"
-#~ msgstr "MQB A0 走停修正"
-
-#, python-format
-#~ msgid "Nidec: Use Stock Longitudinal Control"
-#~ msgstr "Nidec: 使用原廠縱向控制"
-
-#, python-format
-#~ msgid "PQ Steering Patch"
-#~ msgstr "PQ 轉向修正"
-
-#, python-format
-#~ msgid ""
-#~ "Speed-dependent acceleration smoothing. Allows faster accel changes at "
-#~ "low speeds for responsive city driving, smoother changes at highway "
-#~ "speeds for comfort."
-#~ msgstr ""
-#~ "根據速度動態調整加速平滑度。低速時允許更快的加速變化以適應城市駕駛，高速時"
-#~ "則更平順以提升舒適性。"
-
-#, python-format
-#~ msgid ""
-#~ "Use Honda's factory ACC for gas/brake control instead of openpilot. "
-#~ "openpilot will only control steering. Requires reboot to take effect."
-#~ msgstr ""
-#~ "使用 Honda 原廠 ACC 進行油門與煞車控制，而非 openpilot。openpilot 將僅負責"
-#~ "控制轉向。需重新啟動才會生效。"
-
-#, python-format
-#~ msgid "Use MICI (comma four) UI"
-#~ msgstr "使用 MICI (comma four) 介面"
-
-#, python-format
-#~ msgid ""
-#~ "dashy - dragonpilot's all-in-one system hub for you.<br><br>Visit http://"
-#~ "<device_ip>:5088 to access.<br><br>Enable this to use HUD feature (live "
-#~ "streaming)."
-#~ msgstr ""
-#~ "dashy - dragonpilot 的控制中心。<br><br>請訪問 http://<device_ip>:5088 進"
-#~ "入。<br><br>啟用此功能以使用 HUD 功能（即時串流）。"
-
-#, python-format
-#~ msgid ""
-#~ "dashy - dragonpilot's all-in-one system hub for you.<br><br>Visit http://"
-#~ "<device_ip>:5088 to access.<br><br>Enable this to use Tesla HUD."
-#~ msgstr ""
-#~ "dashy - dragonpilot 的控制中心。<br><br>請訪問 http://<device_ip>:5088 進"
-#~ "入。<br><br>啟用此功能以使用 Tesla HUD。"
-
-#, python-format
-#~ msgid "dashy HUD"
-#~ msgstr "dashy HUD"

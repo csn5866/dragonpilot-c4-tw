@@ -1,7 +1,8 @@
+#
 msgid ""
 msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
 "Language: zh-CHT\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
@@ -92,8 +93,7 @@ msgstr "確定要重設校正嗎？"
 msgid "Are you sure you want to uninstall?"
 msgstr "確定要解除安裝嗎？"
 
-#: openpilot/selfdrive/ui/layouts/onboarding.py
-#: system/ui/widgets/network.py
+#: openpilot/selfdrive/ui/layouts/onboarding.py system/ui/widgets/network.py
 msgid "Back"
 msgstr "返回"
 
@@ -117,19 +117,15 @@ msgstr "檢查"
 msgid "CHILL MODE ON"
 msgstr "安穩模式已開啟"
 
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-#: system/ui/widgets/network.py
+#: openpilot/selfdrive/ui/layouts/sidebar.py system/ui/widgets/network.py
 msgid "CONNECT"
 msgstr "連線"
 
 #: system/ui/widgets/network.py
 msgid "CONNECTING..."
-msgstr "連線中..."
+msgstr "連線中…"
 
-#: system/ui/widgets/confirm_dialog.py
-#: system/ui/widgets/keyboard.py
-#: system/ui/widgets/network.py
-#: system/ui/widgets/option_dialog.py
+#: system/ui/widgets/confirm_dialog.py system/ui/widgets/keyboard.py system/ui/widgets/network.py system/ui/widgets/option_dialog.py
 msgid "Cancel"
 msgstr "取消"
 
@@ -199,7 +195,7 @@ msgstr "以 km/h 顯示速度（非 mph）。"
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "Dongle ID"
-msgstr "裝置 ID"
+msgstr "裝置識別碼"
 
 #: openpilot/selfdrive/ui/layouts/settings/software.py
 msgid "Download"
@@ -223,14 +219,13 @@ msgstr "錯誤"
 
 #: openpilot/selfdrive/ui/layouts/sidebar.py
 msgid "ETH"
-msgstr "ETH"
+msgstr "乙太網路"
 
 #: openpilot/selfdrive/ui/widgets/exp_mode_button.py
 msgid "EXPERIMENTAL MODE ON"
 msgstr "實驗模式已開啟"
 
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+#: openpilot/selfdrive/ui/layouts/settings/developer.py openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Enable"
 msgstr "啟用"
 
@@ -308,7 +303,7 @@ msgstr "完成設定"
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Firehose"
-msgstr "資料洪流"
+msgstr "大量上傳"
 
 #: openpilot/selfdrive/ui/layouts/settings/firehose.py
 msgid "Firehose Mode"
@@ -398,9 +393,7 @@ msgstr "無可用發行說明。"
 msgid "OFFLINE"
 msgstr "離線"
 
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-#: system/ui/widgets/confirm_dialog.py
-#: system/ui/widgets/html_render.py
+#: openpilot/selfdrive/ui/layouts/sidebar.py system/ui/widgets/confirm_dialog.py system/ui/widgets/html_render.py
 msgid "OK"
 msgstr "確定"
 
@@ -440,8 +433,7 @@ msgstr "配對裝置"
 msgid "Pair your device to your comma account"
 msgstr "將裝置配對至您的 comma 帳號"
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-#: openpilot/selfdrive/ui/widgets/setup.py
+#: openpilot/selfdrive/ui/layouts/settings/device.py openpilot/selfdrive/ui/widgets/setup.py
 msgid "Pair your device with comma connect (connect.comma.ai) and claim your comma prime offer."
 msgstr "將裝置與 comma connect（connect.comma.ai）配對，領取您的 comma prime 優惠。"
 
@@ -603,7 +595,7 @@ msgstr "網路共享密碼"
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Toggles"
-msgstr "切換"
+msgstr "功能開關"
 
 #: openpilot/selfdrive/ui/layouts/settings/developer.py
 msgid "UI Debug Mode"
@@ -735,7 +727,7 @@ msgstr "計量"
 
 #: openpilot/selfdrive/ui/onroad/hud_renderer.py
 msgid "mph"
-msgstr "mph"
+msgstr "英里／小時"
 
 #: openpilot/selfdrive/ui/layouts/settings/software.py
 msgid "never"
@@ -823,3 +815,548 @@ msgstr "✓ 已訂閱"
 msgid "🔥 Firehose Mode 🔥"
 msgstr "🔥 Firehose 模式 🔥"
 
+msgid "1. openpilot is a driver assistance system."
+msgstr "1. openpilot 是駕駛輔助系統。"
+
+msgid "2. You must pay attention at all times."
+msgstr "2. 您必須隨時專心駕駛。"
+
+msgid "3. You must be ready to take over at any time."
+msgstr "3. 您必須隨時準備接手。"
+
+msgid "4. You are fully responsible for driving the car."
+msgstr "4. 您須對駕車負完全責任。"
+
+msgid "ACTIVE"
+msgstr "使用中"
+
+msgid "Any fast phone or laptop charger should be fine."
+msgstr "支援快速充電的手機或筆電充電器都可以。"
+
+msgid "Device must be registered with the comma.ai backend to pair."
+msgstr "裝置必須先向 comma.ai 伺服器註冊才能配對。"
+
+msgid "Disengage to "
+msgstr "請先解除駕駛輔助以"
+
+msgid "Do all of my segments get pulled in Firehose Mode?"
+msgstr "大量上傳模式會擷取所有行駛片段嗎？"
+
+msgid "Does it matter how or where I drive?"
+msgstr "行駛方式或地點有影響嗎？"
+
+msgid "Does it matter which software I run?"
+msgstr "使用的軟體版本有影響嗎？"
+
+msgid "Enabling this will switch to openpilot longitudinal control."
+msgstr "啟用後將改用 openpilot 縱向控制。"
+
+msgid "Firehose Mode allows you to maximize your training data uploads to improve "
+msgstr "大量上傳模式可增加訓練資料的上傳量，協助改善"
+
+msgid "Firehose Mode can also work while you're driving if connected to a hotspot or unlimited SIM card."
+msgstr "行駛時若已連上熱點或使用不限流量的 SIM 卡，也能使用大量上傳模式。"
+
+msgid ""
+"For maximum effectiveness, bring your device inside and connect to a good USB-C adapter and Wi-Fi weekly.\n"
+"\n"
+msgstr ""
+"為獲得最佳效果，建議每週將裝置帶回室內，接上合適的 USB-C 電源及 Wi-Fi。\n"
+"\n"
+
+msgid ""
+"For maximum effectiveness, bring your device inside and connect to a good USB-C adapter and Wi-Fi weekly.\n"
+"\n"
+"Firehose Mode can also work while you're driving if connected to a hotspot or unlimited SIM card."
+msgstr ""
+"為獲得最佳效果，建議每週將裝置帶回室內，接上合適的 USB-C 電源及 Wi-Fi。\n"
+"\n"
+"行駛時若已連上熱點或使用不限流量的 SIM 卡，也能使用大量上傳模式。"
+
+msgid "Frequently Asked Questions"
+msgstr "常見問題"
+
+msgid "INACTIVE: connect to an unmetered network"
+msgstr "未啟用：請連接不限流量網路"
+
+msgid "If it does not have a clear view of the driver, unplug and remount before continuing."
+msgstr "若鏡頭看不清楚駕駛，請拔除電源並重新安裝後再繼續。"
+
+msgid "Loading..."
+msgstr "載入中…"
+
+msgid "Next, we'll check if comma four can detect the driver properly."
+msgstr "接下來將確認 comma 4 能否正確偵測駕駛。"
+
+msgid "No, we selectively pull a subset of your segments."
+msgstr "不會，我們只會選取部分片段。"
+
+msgid "Nope, just drive as you normally would."
+msgstr "沒有，照平常的方式駕駛即可。"
+
+msgid "Not set"
+msgstr "尚未設定"
+
+msgid "On this car, openpilot defaults to the stock system's built-in ACC."
+msgstr "此車預設由原廠自適應巡航控制（ACC）負責加減速。"
+
+msgid "Pay Attention"
+msgstr "請專心駕駛"
+
+msgid "Please connect to Wi-Fi to complete initial pairing."
+msgstr "請連接 Wi-Fi 以完成首次配對。"
+
+msgid "Please connect to Wi-Fi to fetch your key."
+msgstr "請連上 Wi-Fi 以取得 SSH 金鑰。"
+
+msgid "Please connect to Wi-Fi to update."
+msgstr "請連接 Wi-Fi 以更新。"
+
+msgid "Remount if your face is blocked, or driver monitoring has difficulty tracking your face."
+msgstr "若臉部受到遮擋或駕駛監控難以追蹤臉部，請重新安裝裝置。"
+
+msgid "SSH keys"
+msgstr "SSH 金鑰"
+
+msgid "Sharing your data with comma helps improve openpilot for everyone."
+msgstr "與 comma 分享資料有助於為所有人改善 openpilot。"
+
+msgid "Touch Wheel"
+msgstr "請握住方向盤"
+
+msgid "Using Experimental mode is recommended with openpilot longitudinal control alpha."
+msgstr "使用 openpilot 測試版縱向控制時，建議搭配實驗模式。"
+
+msgid "WARNING: alpha longitudinal control may disable Automatic Emergency Braking (AEB)"
+msgstr "警告：測試版縱向控制可能會停用自動緊急煞車（AEB）。"
+
+msgid "What's a good USB-C adapter?"
+msgstr "適合使用哪種 USB-C 充電器？"
+
+msgid "Yes, only upstream openpilot (and particular forks) are able to be used for training."
+msgstr "有，只有原版 openpilot 和特定衍生版本的資料可供訓練。"
+
+msgid "You must accept the Terms & Conditions to use openpilot."
+msgstr "必須接受使用條款才能使用 openpilot。"
+
+msgid ""
+"accept\n"
+"terms"
+msgstr "接受條款"
+
+msgid "aggressive"
+msgstr "積極"
+
+msgid "allow data uploading"
+msgstr "允許上傳資料"
+
+msgid "alpha longitudinal"
+msgstr "測試版縱向控制"
+
+msgid "always-on driver monitor"
+msgstr "持續監控駕駛"
+
+msgid "apn settings"
+msgstr "存取點設定"
+
+msgid "back"
+msgstr "返回"
+
+msgid "calibrating:\n"
+msgstr "校正中："
+
+msgid "calibrating: "
+msgstr "校正中："
+
+msgid "camerad"
+msgstr "鏡頭服務"
+
+msgid ""
+"caution: installing\n"
+"3rd party software"
+msgstr "注意：正在安裝第三方軟體"
+
+msgid "cellular metered"
+msgstr "行動數據計量"
+
+msgid "choose software"
+msgstr "選擇軟體"
+
+msgid "connect"
+msgstr "連線"
+
+msgid ""
+"connect to\n"
+"continue"
+msgstr "連線以繼續"
+
+msgid ""
+"connect to\n"
+"internet"
+msgstr "連接網際網路"
+
+msgid "connect.comma.ai"
+msgstr "connect.comma.ai"
+
+msgid "connected"
+msgstr "已連線"
+
+msgid "connecting..."
+msgstr "連線中…"
+
+msgid "custom software URL..."
+msgstr "自訂軟體網址…"
+
+msgid "dashy"
+msgstr "整合控制台"
+
+msgid ""
+"decline &\n"
+"uninstall"
+msgstr ""
+"拒絕並\n"
+"解除安裝"
+
+msgid "developer"
+msgstr "開發人員"
+
+msgid "device"
+msgstr "裝置"
+
+msgid "device ID"
+msgstr "裝置識別碼"
+
+msgid "do you want to share video data for training?"
+msgstr "要分享影片資料供訓練使用嗎？"
+
+msgid "download failed"
+msgstr "下載失敗"
+
+msgid "download update"
+msgstr "下載更新"
+
+msgid "dragonpilot"
+msgstr "DragonPilot"
+
+msgid ""
+"driver\n"
+"camera preview"
+msgstr "駕駛鏡頭預覽"
+
+msgid "driver camera data"
+msgstr "駕駛鏡頭資料"
+
+msgid ""
+"driver monitoring\n"
+"check"
+msgstr ""
+"駕駛監控\n"
+"檢查"
+
+msgid "driving personality"
+msgstr "駕駛風格"
+
+msgid "edit"
+msgstr "編輯"
+
+msgid ""
+"enable alpha\n"
+"longitudinal"
+msgstr ""
+"啟用測試版\n"
+"縱向控制"
+
+msgid "enable openpilot"
+msgstr "啟用 openpilot"
+
+msgid "enable roaming"
+msgstr "啟用漫遊"
+
+msgid "enable tethering"
+msgstr "啟用網路共享"
+
+msgid "enabling alpha longitudinal"
+msgstr "啟用測試版縱向控制"
+
+msgid "enter APN..."
+msgstr "輸入 APN…"
+
+msgid "enter GitHub username..."
+msgstr "輸入 GitHub 使用者名稱…"
+
+msgid "enter password..."
+msgstr "請輸入密碼…"
+
+msgid "experimental mode"
+msgstr "實驗模式"
+
+msgid "failed to update"
+msgstr "更新失敗"
+
+msgid "firehose"
+msgstr "大量上傳"
+
+msgid "forgetting..."
+msgstr "移除中…"
+
+msgid ""
+"how to restore to a\n"
+"factory state later"
+msgstr "日後如何還原原廠設定"
+
+msgid "install openpilot"
+msgstr "安裝 openpilot"
+
+msgid "joystick debug mode"
+msgstr "搖桿除錯模式"
+
+msgid "lane departure warnings"
+msgstr "車道偏離警示"
+
+msgid "lateral maneuver mode"
+msgstr "橫向操控測試模式"
+
+msgid "longitudinal maneuver mode"
+msgstr "縱向操控測試模式"
+
+msgid "looking for driver"
+msgstr "正在尋找駕駛"
+
+msgid ""
+"make sure comma\n"
+"four can see your face"
+msgstr ""
+"請確保 comma 4\n"
+"能看清楚您的臉"
+
+msgid "network"
+msgstr "網路"
+
+msgid "network usage"
+msgstr "網路用量"
+
+msgid "next"
+msgstr "下一步"
+
+msgid "no alerts"
+msgstr "沒有警示"
+
+msgid "no, don't upload"
+msgstr "不，不要上傳"
+
+msgid "not connected"
+msgstr "未連線"
+
+msgid "not in range"
+msgstr "不在範圍內"
+
+msgid ""
+"openpilot can't start\n"
+"check alerts"
+msgstr ""
+"openpilot 無法啟動\n"
+"請查看警示"
+
+msgid ""
+"openpilot learns to drive by watching humans, like you, drive.\n"
+"\n"
+msgstr ""
+"openpilot 透過觀察人類駕駛來學習。\n"
+"\n"
+
+msgid ""
+"openpilot learns to drive by watching humans, like you, drive.\n"
+"\n"
+"Firehose Mode allows you to maximize your training data uploads to improve openpilot's driving models. More data means bigger models, which means better Experimental Mode."
+msgstr ""
+"openpilot 透過觀察人類（也就是您）的駕駛方式來學習。\n"
+"\n"
+"Firehose 模式可讓您最大化上傳訓練資料，以改進 openpilot 的駕駛模型。更多資料代表更大的模型，也就代表更好的實驗模式。"
+
+msgid "openpilot uses the cabin camera to check if the driver is distracted."
+msgstr "openpilot 會使用車內鏡頭檢查駕駛是否分心。"
+
+msgid "openpilot's driving models. More data means bigger models, which means better Experimental Mode."
+msgstr "openpilot 的駕駛模型。資料越多，模型就能越大，實驗模式也能更完善。"
+
+msgid "or go to https://comma.ai/terms"
+msgstr "或前往 https://comma.ai/terms"
+
+msgid "or open browser"
+msgstr "或開啟瀏覽器"
+
+msgid "pair"
+msgstr "配對"
+
+msgid "pair with comma connect"
+msgstr "與 comma connect 配對"
+
+msgid "paired"
+msgstr "已配對"
+
+msgid "pairing device"
+msgstr "正在配對裝置"
+
+msgid "power off"
+msgstr "關機"
+
+msgid "reboot"
+msgstr "重新啟動"
+
+msgid ""
+"reboot\n"
+"device"
+msgstr "重新啟動裝置"
+
+msgid "record & upload driver camera"
+msgstr "錄製並上傳駕駛影像"
+
+msgid "record & upload mic audio"
+msgstr "錄製並上傳麥克風音訊"
+
+msgid "regulatory info"
+msgstr "法規資訊"
+
+msgid "relaxed"
+msgstr "舒適"
+
+msgid "release"
+msgstr "放開"
+
+msgid "reset"
+msgstr "重設"
+
+msgid "reset calibration"
+msgstr "重設校正"
+
+msgid "restart"
+msgstr "重新啟動"
+
+msgid ""
+"review\n"
+"training guide"
+msgstr "複習教學指南"
+
+msgid "scan to access"
+msgstr "掃碼存取"
+
+msgid "scroll to continue"
+msgstr "捲動以繼續"
+
+msgid "searching for networks"
+msgstr "搜尋網路中"
+
+msgid "serial"
+msgstr "序號"
+
+msgid "slide to\n"
+msgstr "滑動以"
+
+msgid "slide to forget"
+msgstr "滑動以移除網路"
+
+msgid "standard"
+msgstr "標準"
+
+msgid "start"
+msgstr "開始"
+
+msgid ""
+"start the car to\n"
+"use openpilot"
+msgstr "請啟動車輛以使用 openpilot"
+
+msgid "starting"
+msgstr "啟動中"
+
+msgid "starting..."
+msgstr "啟動中…"
+
+msgid "subscribed"
+msgstr "已訂閱"
+
+msgid "swipe down to go back"
+msgstr "向下滑動以返回"
+
+msgid "swipe for QR code"
+msgstr "滑動以顯示行動條碼"
+
+msgid "system booting"
+msgstr "系統啟動中"
+
+msgid ""
+"terms &\n"
+"conditions"
+msgstr "使用條款"
+
+msgid ""
+"terms and\n"
+"conditions"
+msgstr "使用條款"
+
+msgid "tethering"
+msgstr "熱點分享中"
+
+msgid "tethering password"
+msgstr "熱點密碼"
+
+msgid "toggles"
+msgstr "功能開關"
+
+msgid "ui debug mode"
+msgstr "介面除錯模式"
+
+msgid "uninstall"
+msgstr "解除安裝"
+
+msgid "uninstall openpilot"
+msgstr "解除安裝 openpilot"
+
+msgid "unsupported"
+msgstr "不支援"
+
+msgid "up to date"
+msgstr "已是最新版本"
+
+msgid "update now"
+msgstr "立即更新"
+
+msgid "update openpilot"
+msgstr "更新 openpilot"
+
+msgid ""
+"updater failed\n"
+"to respond"
+msgstr "更新程式無回應"
+
+msgid "upgrade to prime"
+msgstr "升級 Prime"
+
+msgid "use metric units"
+msgstr "使用公制單位"
+
+msgid ""
+"waiting for\n"
+"internet..."
+msgstr "等待網路連線…"
+
+msgid "what is openpilot?"
+msgstr "什麼是 openpilot？"
+
+msgid "wi-fi"
+msgstr "Wi-Fi"
+
+msgid "wrong password"
+msgstr "密碼錯誤"
+
+msgid "{} segments of your driving is in the training dataset so far."
+msgstr "目前訓練資料集已收錄您的 {} 段行駛資料。"
+
+msgid "• It has not been tested by comma."
+msgstr "• 未經 comma 測試。"
+
+msgid "• It may damage your device and/or vehicle."
+msgstr "• 可能損壞裝置或車輛。"
+
+msgid "• It may not comply with safety standards."
+msgstr "• 可能不符合安全標準。"

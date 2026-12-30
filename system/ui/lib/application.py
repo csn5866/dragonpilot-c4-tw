@@ -117,7 +117,7 @@ _OPFONT_WEIGHT = {
 
 def _opfont_filename(inter_filename: str, lang_code: str) -> str:
   """Map an Inter font filename to the equivalent OpFont filename for a language."""
-  weight_name = _OPFONT_WEIGHT.get(inter_filename, "Regular")
+  weight_name = "Bold" if lang_code == "zh-CHT" else _OPFONT_WEIGHT.get(inter_filename, "Regular")
   return f"OpFont-{weight_name}-{lang_code}.fnt"
 
 
